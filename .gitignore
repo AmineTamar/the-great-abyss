@@ -1,0 +1,25 @@
+# Godot 4
+.godot/
+/android/
+*.translation
+export_credentials.cfg
+*.tmp
+*.bak
+
+# Local, machine-specific or private configuration
+.mcp.json
+.claude/settings.local.json
+.claude/projects/
+.vscode/
+.idea/
+*.env
+.env*
+*.pem
+*.key
+token
+**/godot-mcp-bridge/token
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

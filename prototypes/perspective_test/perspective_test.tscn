@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" uid="uid://kvoakutkc4of" path="res://prototypes/perspective_test/perspective_test.gd" id="1"]
+
+[node name="Main" type="Node2D"]
+script = ExtResource("1")

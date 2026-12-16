@@ -1,0 +1,56 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="Texture2D" uid="uid://d2rn30rxugwta" path="res://assets/environments/layer_01/courtyard_background.png" id="1_bg"]
+[ext_resource type="Script" uid="uid://3rsbjoj2ktk" path="res://scripts/lightkeeper.gd" id="2_script"]
+[ext_resource type="Texture2D" uid="uid://df4jsgvub4c18" path="res://assets/characters/lightkeeper/lightkeeper_idle.png" id="3_lk"]
+
+[sub_resource type="Gradient" id="Gradient_shadow"]
+offsets = PackedFloat32Array(0, 0.5, 1)
+colors = PackedColorArray(0, 0, 0, 0.45, 0, 0, 0, 0.25, 0, 0, 0, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_shadow"]
+gradient = SubResource("Gradient_shadow")
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1, 0.5)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_feet"]
+radius = 7.0
+
+[node name="Courtyard" type="Node2D"]
+texture_filter = 4
+
+[node name="Background" type="Sprite2D" parent="."]
+texture = ExtResource("1_bg")
+centered = false
+
+[node name="Walls" type="StaticBody2D" parent="."]
+
+[node name="WalkableBoundary" type="CollisionPolygon2D" parent="Walls"]
+build_mode = 1
+polygon = PackedVector2Array(0, 440, 90, 410, 170, 380, 260, 360, 330, 310, 380, 260, 425, 240, 440, 175, 520, 175, 535, 235, 600, 235, 650, 205, 760, 150, 880, 100, 925, 125, 975, 130, 1040, 190, 1110, 235, 1190, 280, 1270, 300, 1310, 350, 1380, 380, 1440, 420, 1400, 455, 1290, 540, 1200, 600, 1100, 660, 1000, 690, 960, 760, 880, 785, 760, 800, 700, 815, 600, 800, 560, 770, 470, 740, 430, 700, 380, 675, 345, 700, 225, 815, 195, 860, 185, 941, 0, 941, 0, 735, 30, 710, 140, 600, 175, 570, 150, 520, 60, 500, 0, 520)
+
+[node name="Lightkeeper" type="CharacterBody2D" parent="."]
+position = Vector2(822, 448)
+motion_mode = 1
+script = ExtResource("2_script")
+
+[node name="Sprite" type="Sprite2D" parent="Lightkeeper"]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("3_lk")
+centered = false
+offset = Vector2(-640, -1168)
+
+[node name="Shadow" type="Sprite2D" parent="Lightkeeper/Sprite"]
+show_behind_parent = true
+scale = Vector2(7, 2.3)
+texture = SubResource("GradientTexture2D_shadow")
+
+[node name="Feet" type="CollisionShape2D" parent="Lightkeeper"]
+shape = SubResource("CircleShape2D_feet")
+
+[node name="Camera2D" type="Camera2D" parent="Lightkeeper"]
+limit_left = 0
+limit_top = 0
+limit_right = 1672
+limit_bottom = 941
