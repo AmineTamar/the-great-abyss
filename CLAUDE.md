@@ -17,6 +17,13 @@ Current goal: one complete playable first layer.
 - Character scale 0.100, camera zoom 0.766 (character ≈12.4% of viewport height).
 - Feet-anchored character, responsive screen-relative WASD, existing collision polygons.
 - Smooth texture filtering with mipmaps.
+- Courtyard environment, lighting and walkable collision as currently committed.
+- Lightkeeper polish: outline/contrast shader, ground shadow, lantern glow and ground light.
+
+## Development sandbox
+- `courtyard.tscn` is the official first development sandbox: use it to develop and test animation,
+  movement, dash, combat, enemies, weapons, abilities, VFX/SFX, progression, upgrades and balancing.
+- Build gameplay systems as reusable, level-independent components; do not couple them to the courtyard.
 
 ## Layout
 - Main scene: `scenes/environments/courtyard.tscn`; player script: `scripts/lightkeeper.gd`.
