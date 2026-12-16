@@ -2,41 +2,42 @@
 
 Single-player 2D action roguelike: exploration, survival, extraction and character builds.
 The player descends through increasingly dangerous layers of a mysterious abyss.
-Current goal: one complete playable first layer.
+The Lightkeeper is the first playable character.
 
-## Creative direction
-- Hades-inspired camera and responsive combat.
-- Painterly anime fantasy environments; handcrafted illustrated locations.
-- Mysterious, atmospheric world with enormous depth.
-- The Lightkeeper is the first playable character.
-- Approved AI-generated artwork is allowed.
+## Current priorities (gameplay first)
+1. Gameplay mechanics
+2. Combat and enemy behaviour
+3. Character and weapon progression
+4. Exploration and extraction
+5. Map and level design
+6. Story and worldbuilding
+7. Completing Layer 1
+
+Art style is undecided (pixel art is a strong candidate). Art production is postponed:
+use simple geometric placeholders only. Do not generate or integrate artwork unless asked.
+The previous painterly art is archived at git tag `archive/painterly-courtyard`.
 
 ## Approved baseline (do not change without approval)
-- Godot 4.8, fully 2D, illustrated isometric environments (perspective is painted in; no extra projection).
+- Godot 4.8, fully 2D. Fixed 35° elevated orthographic view: ground depth × sin 35°, heights × cos 35°
+  (`scripts/camera_tilt.gd`); gameplay and movement stay in plain screen space.
 - Logical resolution 1280×720, test window 1920×1080, stretch canvas_items / keep / fractional.
-- Character scale 0.100, camera zoom 0.766 (character ≈12.4% of viewport height).
-- Feet-anchored character, responsive screen-relative WASD, existing collision polygons.
-- Smooth texture filtering with mipmaps.
-- Courtyard environment, lighting and walkable collision as currently committed.
-- Lightkeeper polish: outline/contrast shader, ground shadow, lantern glow and ground light.
-
-## Development sandbox
-- `courtyard.tscn` is the official first development sandbox: use it to develop and test animation,
-  movement, dash, combat, enemies, weapons, abilities, VFX/SFX, progression, upgrades and balancing.
-- Build gameplay systems as reusable, level-independent components; do not couple them to the courtyard.
+- Camera zoom 0.766; character ≈116 world px tall (≈12.4% of viewport height).
+- Feet-anchored character with 7 px feet collision, responsive screen-relative WASD.
 
 ## Layout
-- Main scene: `scenes/environments/courtyard.tscn`; player script: `scripts/lightkeeper.gd`.
-- Assets: `assets/` (characters, environments, effects, audio, ui).
-- `prototypes/perspective_test/`: archived camera experiment; reference only.
-- Skills: `.claude/skills/` (abyss-art is ours; others are pinned third-party, see UPSTREAM.md).
+- Main scene: `scenes/environments/test_arena.tscn` (geometric sandbox for all gameplay development).
+- Player: `scenes/characters/lightkeeper.tscn`, gameplay in `scripts/lightkeeper.gd`,
+  placeholder visual in `scripts/directional_placeholder.gd`.
+- Placeholder level pieces: `scripts/arena_floor.gd`, `scripts/arena_block.gd` (Y-sorted boxes with collision).
+- Skills: `.claude/skills/` (pinned third-party, see UPSTREAM.md).
 - MCP: Godot MCP bridge (localhost-only, authenticated) via the editor addon in `addons/`.
 
 ## Development rules
+- Build gameplay systems as reusable, level-independent components.
+- Keep gameplay and visual presentation separate.
 - Work incrementally; stop after each requested milestone for playtesting.
 - Preserve approved decisions.
 - Consult only relevant skills.
-- Keep gameplay and visual presentation separate.
 - Avoid unnecessary complexity and premature optimization.
 - Run targeted checks appropriate to each change; avoid repetitive testing and excessive documentation.
 - Never send inputs to the user's live game.
