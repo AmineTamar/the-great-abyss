@@ -1,12 +1,24 @@
-[gd_scene load_steps=4 format=3]
+[gd_scene load_steps=15 format=3]
 
 [ext_resource type="Script" uid="uid://3rsbjoj2ktk" path="res://scripts/lightkeeper.gd" id="1_script"]
 [ext_resource type="Script" path="res://scripts/directional_placeholder.gd" id="2_visual"]
+[ext_resource type="Script" path="res://scripts/dash.gd" id="3_dash"]
+[ext_resource type="Script" path="res://scripts/combat/health.gd" id="4_health"]
+[ext_resource type="Script" path="res://scripts/combat/projectile_weapon.gd" id="5_weapon"]
+[ext_resource type="Script" path="res://scripts/visuals/aim_indicator.gd" id="6_aim"]
+[ext_resource type="Script" path="res://scripts/visuals/dash_afterimages.gd" id="7_afterimages"]
+[ext_resource type="Script" path="res://scripts/visuals/overhead_health_bar.gd" id="8_healthbar"]
+[ext_resource type="Script" path="res://scripts/combat/burning_memory.gd" id="9_memory"]
+[ext_resource type="Script" path="res://scripts/combat/lantern_detonation.gd" id="10_detonation"]
+[ext_resource type="Script" path="res://scripts/combat/dawn_ascension.gd" id="11_ultimate"]
+[ext_resource type="Script" path="res://scripts/combat/radiance.gd" id="12_radiance"]
+[ext_resource type="Script" path="res://scripts/visuals/feedback.gd" id="13_feedback"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_feet"]
 radius = 7.0
 
 [node name="Lightkeeper" type="CharacterBody2D"]
+collision_layer = 2
 motion_mode = 1
 script = ExtResource("1_script")
 
@@ -17,3 +29,44 @@ script = ExtResource("2_visual")
 shape = SubResource("CircleShape2D_feet")
 
 [node name="Camera2D" type="Camera2D" parent="."]
+
+[node name="Dash" type="Node" parent="."]
+script = ExtResource("3_dash")
+
+[node name="Health" type="Node" parent="."]
+script = ExtResource("4_health")
+max_health = 100.0
+invulnerability_time = 0.6
+
+[node name="MagicBolt" type="Node2D" parent="."]
+script = ExtResource("5_weapon")
+projectile_radius = 8.0
+projectile_glow_radius = 18.0
+projectile_trail_length = 80.0
+
+[node name="AimIndicator" type="Node2D" parent="." node_paths=PackedStringArray("weapon")]
+script = ExtResource("6_aim")
+weapon = NodePath("../MagicBolt")
+
+[node name="DashAfterimages" type="Node2D" parent="." node_paths=PackedStringArray("dash")]
+script = ExtResource("7_afterimages")
+dash = NodePath("../Dash")
+
+[node name="HealthBar" type="Node2D" parent="." node_paths=PackedStringArray("health")]
+script = ExtResource("8_healthbar")
+health = NodePath("../Health")
+
+[node name="Radiance" type="Node" parent="."]
+script = ExtResource("12_radiance")
+
+[node name="DawnAscension" type="Node2D" parent="."]
+script = ExtResource("11_ultimate")
+
+[node name="LanternDetonation" type="Node2D" parent="."]
+script = ExtResource("10_detonation")
+
+[node name="BurningMemory" type="Node2D" parent="."]
+script = ExtResource("9_memory")
+
+[node name="Feedback" type="Node" parent="."]
+script = ExtResource("13_feedback")

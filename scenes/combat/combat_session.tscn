@@ -1,0 +1,157 @@
+[gd_scene load_steps=15 format=3]
+
+[ext_resource type="Script" path="res://scripts/combat/combat_session.gd" id="1_session"]
+[ext_resource type="Script" path="res://scripts/combat/flow_field.gd" id="2_flow"]
+[ext_resource type="Script" path="res://scripts/combat/enemy_spawner.gd" id="3_spawner"]
+[ext_resource type="PackedScene" path="res://scenes/enemies/abyss_crawler.tscn" id="4_crawler"]
+[ext_resource type="Script" path="res://scripts/ui/hud.gd" id="5_hud"]
+[ext_resource type="Script" path="res://scripts/ui/dash_cooldown_indicator.gd" id="6_dash_ui"]
+[ext_resource type="Script" path="res://scripts/ui/game_over_screen.gd" id="7_game_over"]
+[ext_resource type="Script" path="res://scripts/ui/perf_overlay.gd" id="8_perf"]
+[ext_resource type="Script" path="res://scripts/combat/wave_director.gd" id="9_director"]
+[ext_resource type="Script" path="res://scripts/combat/xp_field.gd" id="10_xp"]
+[ext_resource type="Script" path="res://scripts/ui/level_up_screen.gd" id="11_level_up"]
+[ext_resource type="Script" path="res://scripts/ui/debug_menu.gd" id="12_debug"]
+[ext_resource type="Script" path="res://scripts/audio/sfx.gd" id="13_sfx"]
+
+[node name="CombatSession" type="Node2D"]
+y_sort_enabled = true
+script = ExtResource("1_session")
+
+[node name="FlowField" type="Node" parent="."]
+script = ExtResource("2_flow")
+
+[node name="EnemySpawner" type="Node" parent="." node_paths=PackedStringArray("container", "flow")]
+script = ExtResource("3_spawner")
+enemy_scene = ExtResource("4_crawler")
+container = NodePath("../Enemies")
+flow = NodePath("../FlowField")
+auto_spawn = false
+
+[node name="WaveDirector" type="Node" parent="."]
+script = ExtResource("9_director")
+
+[node name="XpField" type="Node2D" parent="."]
+script = ExtResource("10_xp")
+
+[node name="Enemies" type="Node2D" parent="."]
+y_sort_enabled = true
+
+[node name="Projectiles" type="Node2D" parent="." groups=["projectile_container"]]
+y_sort_enabled = true
+
+[node name="Sfx" type="Node" parent="."]
+script = ExtResource("13_sfx")
+
+[node name="HUD" type="CanvasLayer" parent="."]
+process_mode = 3
+
+[node name="Hud" type="Control" parent="HUD"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("5_hud")
+
+[node name="DashIndicator" type="Control" parent="HUD/Hud"]
+visible = false
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 20.0
+offset_top = -64.0
+offset_right = 180.0
+offset_bottom = -20.0
+grow_vertical = 0
+mouse_filter = 2
+script = ExtResource("6_dash_ui")
+
+[node name="PerfOverlay" type="Control" parent="HUD/Hud" node_paths=PackedStringArray("session")]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("8_perf")
+session = NodePath("../../..")
+
+[node name="LevelUp" type="CanvasLayer" parent="."]
+process_mode = 3
+layer = 8
+
+[node name="Screen" type="Control" parent="LevelUp"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("11_level_up")
+
+[node name="DebugMenu" type="CanvasLayer" parent="." node_paths=PackedStringArray("session")]
+script = ExtResource("12_debug")
+session = NodePath("..")
+
+[node name="GameOver" type="CanvasLayer" parent="."]
+process_mode = 3
+layer = 10
+
+[node name="Screen" type="Control" parent="GameOver"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("7_game_over")
+
+[node name="Dim" type="ColorRect" parent="GameOver/Screen"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.02, 0.02, 0.05, 0.72)
+
+[node name="Box" type="VBoxContainer" parent="GameOver/Screen"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -340.0
+offset_top = -300.0
+offset_right = 340.0
+offset_bottom = 300.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 18
+alignment = 1
+
+[node name="Title" type="Label" parent="GameOver/Screen/Box"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+text = "YOU FELL"
+horizontal_alignment = 1
+
+[node name="Summary" type="Label" parent="GameOver/Screen/Box"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 17
+horizontal_alignment = 1
+
+[node name="RestartButton" type="Button" parent="GameOver/Screen/Box"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(220, 44)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 20
+text = "Restart  (Enter / A)"

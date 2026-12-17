@@ -8,6 +8,7 @@ export_credentials.cfg
 
 # Local, machine-specific or private configuration
 .mcp.json
+/.codex/config.toml
 .claude/settings.local.json
 .claude/projects/
 .vscode/

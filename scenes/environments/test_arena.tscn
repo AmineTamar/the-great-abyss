@@ -1,8 +1,9 @@
-[gd_scene load_steps=4 format=3]
+[gd_scene load_steps=5 format=3]
 
 [ext_resource type="Script" path="res://scripts/arena_floor.gd" id="1_floor"]
 [ext_resource type="Script" path="res://scripts/arena_block.gd" id="2_block"]
 [ext_resource type="PackedScene" path="res://scenes/characters/lightkeeper.tscn" id="3_player"]
+[ext_resource type="PackedScene" path="res://scenes/combat/combat_session.tscn" id="4_session"]
 
 [node name="TestArena" type="Node2D"]
 y_sort_enabled = true
@@ -69,6 +70,58 @@ size = Vector2(56, 56)
 height = 48.0
 color = Color(0.62, 0.5, 0.3, 1)
 
+[node name="MovementLab" type="Node2D" parent="."]
+y_sort_enabled = true
+
+[node name="GateW" type="StaticBody2D" parent="MovementLab"]
+position = Vector2(1570, 600)
+script = ExtResource("2_block")
+size = Vector2(140, 50)
+height = 50.0
+color = Color(0.32, 0.52, 0.52, 1)
+
+[node name="GateE" type="StaticBody2D" parent="MovementLab"]
+position = Vector2(1743, 600)
+script = ExtResource("2_block")
+size = Vector2(154, 50)
+height = 50.0
+color = Color(0.32, 0.52, 0.52, 1)
+
+[node name="CornerTop" type="StaticBody2D" parent="MovementLab"]
+position = Vector2(1600, 720)
+script = ExtResource("2_block")
+size = Vector2(160, 70)
+height = 40.0
+color = Color(0.32, 0.52, 0.52, 1)
+
+[node name="CornerSide" type="StaticBody2D" parent="MovementLab"]
+position = Vector2(1532, 800)
+script = ExtResource("2_block")
+size = Vector2(24, 140)
+height = 40.0
+color = Color(0.32, 0.52, 0.52, 1)
+
+[node name="Step1" type="StaticBody2D" parent="MovementLab"]
+position = Vector2(1660, 820)
+script = ExtResource("2_block")
+size = Vector2(40, 70)
+height = 32.0
+color = Color(0.32, 0.52, 0.52, 1)
+
+[node name="Step2" type="StaticBody2D" parent="MovementLab"]
+position = Vector2(1700, 860)
+script = ExtResource("2_block")
+size = Vector2(40, 70)
+height = 32.0
+color = Color(0.32, 0.52, 0.52, 1)
+
+[node name="Step3" type="StaticBody2D" parent="MovementLab"]
+position = Vector2(1740, 900)
+script = ExtResource("2_block")
+size = Vector2(40, 70)
+height = 32.0
+color = Color(0.32, 0.52, 0.52, 1)
+
 [node name="Lightkeeper" parent="." instance=ExtResource("3_player")]
 position = Vector2(1000, 640)
 
@@ -77,5 +130,9 @@ limit_left = 0
 limit_top = 0
 limit_right = 2000
 limit_bottom = 1150
+
+[node name="CombatSession" parent="." node_paths=PackedStringArray("player") instance=ExtResource("4_session")]
+player = NodePath("../Lightkeeper")
+arena_bounds = Rect2(160, 220, 1680, 720)
 
 [editable path="Lightkeeper"]
