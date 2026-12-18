@@ -1,0 +1,14 @@
+config_version=5
+
+[application]
+config/name="The Great Abyss Sprite Pilot"
+run/main_scene="res://preview.tscn"
+config/features=PackedStringArray("4.3", "GL Compatibility")
+
+[display]
+window/size/viewport_width=480
+window/size/viewport_height=260
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.10, 0.095, 0.14, 1)

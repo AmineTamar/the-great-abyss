@@ -1,10 +1,11 @@
-[gd_scene load_steps=6 format=3]
+[gd_scene load_steps=7 format=3]
 
 [ext_resource type="Script" path="res://scripts/arena_floor.gd" id="1_floor"]
 [ext_resource type="Script" path="res://scripts/arena_block.gd" id="2_block"]
 [ext_resource type="PackedScene" path="res://scenes/characters/lightkeeper.tscn" id="3_player"]
 [ext_resource type="PackedScene" path="res://scenes/combat/combat_session.tscn" id="4_session"]
 [ext_resource type="Script" path="res://scripts/ui/debug_presets.gd" id="5_presets"]
+[ext_resource type="SpriteFrames" path="res://assets/characters/spritesheets/abyss_pilot_v01/abyss_sprite_frames.tres" id="6_pilot"]
 
 [node name="SurvivalArena" type="Node2D"]
 y_sort_enabled = true
@@ -29,6 +30,9 @@ color = Color(0.42, 0.4, 0.5, 1)
 
 [node name="Lightkeeper" parent="." instance=ExtResource("3_player")]
 position = Vector2(2000, 1300)
+
+[node name="Visual" parent="Lightkeeper" index="0"]
+pilot_frames = ExtResource("6_pilot")
 
 [node name="Camera2D" parent="Lightkeeper" index="2"]
 limit_left = 0

@@ -1,0 +1,194 @@
+{
+  "checks": {
+    "frame_count_and_order": true,
+    "alpha": true,
+    "clipping": true,
+    "fixed_pivot": true,
+    "direction_mapping": true,
+    "atlas_regions": true
+  },
+  "animations": {
+    "Idle": {
+      "N": {
+        "frames": 24,
+        "distinct_pixels": 24,
+        "first_equals_last_pixels": false,
+        "min_canvas_margin_px": 22,
+        "silhouette_height_px": [
+          188,
+          190
+        ],
+        "max_ink_area_jump_percentage_points": 0.089
+      },
+      "NE": {
+        "frames": 24,
+        "distinct_pixels": 24,
+        "first_equals_last_pixels": false,
+        "min_canvas_margin_px": 23,
+        "silhouette_height_px": [
+          192,
+          194
+        ],
+        "max_ink_area_jump_percentage_points": 0.105
+      },
+      "E": {
+        "frames": 24,
+        "distinct_pixels": 24,
+        "first_equals_last_pixels": false,
+        "min_canvas_margin_px": 23,
+        "silhouette_height_px": [
+          195,
+          197
+        ],
+        "max_ink_area_jump_percentage_points": 0.083
+      },
+      "SE": {
+        "frames": 24,
+        "distinct_pixels": 24,
+        "first_equals_last_pixels": false,
+        "min_canvas_margin_px": 22,
+        "silhouette_height_px": [
+          197,
+          199
+        ],
+        "max_ink_area_jump_percentage_points": 0.152
+      },
+      "S": {
+        "frames": 24,
+        "distinct_pixels": 24,
+        "first_equals_last_pixels": false,
+        "min_canvas_margin_px": 22,
+        "silhouette_height_px": [
+          194,
+          194
+        ],
+        "max_ink_area_jump_percentage_points": 0.065
+      },
+      "SW": {
+        "frames": 24,
+        "distinct_pixels": 24,
+        "first_equals_last_pixels": false,
+        "min_canvas_margin_px": 21,
+        "silhouette_height_px": [
+          198,
+          200
+        ],
+        "max_ink_area_jump_percentage_points": 0.094
+      },
+      "W": {
+        "frames": 24,
+        "distinct_pixels": 24,
+        "first_equals_last_pixels": false,
+        "min_canvas_margin_px": 21,
+        "silhouette_height_px": [
+          196,
+          199
+        ],
+        "max_ink_area_jump_percentage_points": 0.079
+      },
+      "NW": {
+        "frames": 24,
+        "distinct_pixels": 24,
+        "first_equals_last_pixels": false,
+        "min_canvas_margin_px": 22,
+        "silhouette_height_px": [
+          193,
+          195
+        ],
+        "max_ink_area_jump_percentage_points": 0.072
+      }
+    },
+    "Run": {
+      "N": {
+        "frames": 18,
+        "distinct_pixels": 18,
+        "first_equals_last_pixels": false,
+        "min_canvas_margin_px": 18,
+        "silhouette_height_px": [
+          183,
+          201
+        ],
+        "max_ink_area_jump_percentage_points": 0.187
+      },
+      "NE": {
+        "frames": 18,
+        "distinct_pixels": 18,
+        "first_equals_last_pixels": false,
+        "min_canvas_margin_px": 20,
+        "silhouette_height_px": [
+          175,
+          200
+        ],
+        "max_ink_area_jump_percentage_points": 0.96
+      },
+      "E": {
+        "frames": 18,
+        "distinct_pixels": 18,
+        "first_equals_last_pixels": false,
+        "min_canvas_margin_px": 25,
+        "silhouette_height_px": [
+          164,
+          192
+        ],
+        "max_ink_area_jump_percentage_points": 0.816
+      },
+      "SE": {
+        "frames": 18,
+        "distinct_pixels": 18,
+        "first_equals_last_pixels": false,
+        "min_canvas_margin_px": 26,
+        "silhouette_height_px": [
+          167,
+          195
+        ],
+        "max_ink_area_jump_percentage_points": 0.587
+      },
+      "S": {
+        "frames": 18,
+        "distinct_pixels": 18,
+        "first_equals_last_pixels": false,
+        "min_canvas_margin_px": 28,
+        "silhouette_height_px": [
+          172,
+          192
+        ],
+        "max_ink_area_jump_percentage_points": 0.295
+      },
+      "SW": {
+        "frames": 18,
+        "distinct_pixels": 18,
+        "first_equals_last_pixels": false,
+        "min_canvas_margin_px": 26,
+        "silhouette_height_px": [
+          167,
+          195
+        ],
+        "max_ink_area_jump_percentage_points": 0.722
+      },
+      "W": {
+        "frames": 18,
+        "distinct_pixels": 18,
+        "first_equals_last_pixels": false,
+        "min_canvas_margin_px": 24,
+        "silhouette_height_px": [
+          166,
+          194
+        ],
+        "max_ink_area_jump_percentage_points": 1.115
+      },
+      "NW": {
+        "frames": 18,
+        "distinct_pixels": 18,
+        "first_equals_last_pixels": false,
+        "min_canvas_margin_px": 19,
+        "silhouette_height_px": [
+          176,
+          201
+        ],
+        "max_ink_area_jump_percentage_points": 1.224
+      }
+    }
+  },
+  "render_seconds": 39.81,
+  "packing_and_preview_seconds": 3.76
+}

@@ -1,8 +1,8 @@
 # Project status
 
-_Updated 2026-12-17 by Codex._
+_Updated 2026-12-18 by Codex._
 
-**Current package:** none in progress. Waiting for owner playtest feedback on P01.1.
+**Current package:** none in progress. Waiting for owner playtest feedback on P01.1 and the animated player visual pilot.
 **Last completed package:** P01.1, combat identity and boss overhaul (implemented, playtest pending).
 **Mode:** RAPID PROTOTYPE.
 
@@ -14,6 +14,8 @@ _Updated 2026-12-17 by Codex._
   director, Hollow Warden boss, run summary, F7 sandbox.
 - P01.1: Q/E/R kit with Radiance combos, behavioural upgrades, three-phase Warden with boss arrival,
   weapon visuals, feedback (shake, hit-stop, slow-mo), procedural sounds, ability HUD.
+- Animated player visual pilot in the survival arena. V switches appearance, B cycles sprite height,
+  and N/M adjust Run playback speed. Defaults to 64 world px, 12 FPS Idle and 24 FPS Run.
 
 ## In progress
 Nothing. No half-finished systems known.
@@ -26,14 +28,15 @@ permanent progression; first abyss layer. Modular four-slot ability system is pr
 - No confirmed open bugs. New tuning is experimental. Preserve the approved baseline in `DESIGN_DECISIONS.md`.
 
 ## Pending owner feedback
-P01.1 playtest; M02.6 baseline pace playtest.
+P01.1 playtest; M02.6 baseline pace playtest; animated player scale and stride readability.
 
 ## Recommended next step
-Owner playtests P01.1 (survival arena, F7 sandbox for abilities/boss), then chooses revisions or defines P02.
+Owner playtests the visual pilot and P01.1 (F7 sandbox for abilities/boss), then chooses revisions or defines P02.
 
-## Last verification (2026-12-17)
-Codex verified 174 tools in a fresh MCP session and retrieved project info and the open TestArena tree.
-Codex ran the full Godot 4.8 headless suite. All 41 tests passed.
+## Last verification (2026-12-18)
+The survival arena and sprite preview launched headless in Godot 4.8. All 41 existing tests passed.
+The supplied asset check verified 16 clips and 336 frames. Arena checks covered movement directions,
+stride phase, independent aim, the debug controls, dash effects and the sprite's damage flash.
 
 ## Working tree at checkpoint
 The local P01.1 checkpoint includes gameplay, tests, documents and project skills. Client settings and Godot caches stay local. Check `git status --short` for subsequent work.

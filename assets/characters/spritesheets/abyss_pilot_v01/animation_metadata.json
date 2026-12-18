@@ -1,0 +1,3778 @@
+{
+  "schema": 1,
+  "frame_size": [
+    256,
+    256
+  ],
+  "fixed_pivot_px": [
+    128.0,
+    204.0
+  ],
+  "elevation_deg": 30,
+  "ortho_scale_m": 1.24,
+  "style": "painterly",
+  "directions": {
+    "N": 180,
+    "NE": 225,
+    "E": 270,
+    "SE": 315,
+    "S": 0,
+    "SW": 45,
+    "W": 90,
+    "NW": 135
+  },
+  "animations": {
+    "Idle": {
+      "fps": 12,
+      "loop": true,
+      "frame_count": 24,
+      "directions": {
+        "N": [
+          {
+            "index": 0,
+            "atlas": "idle.png",
+            "rect": [
+              1,
+              1,
+              256,
+              256
+            ],
+            "source_frame": 1.0
+          },
+          {
+            "index": 1,
+            "atlas": "idle.png",
+            "rect": [
+              259,
+              1,
+              256,
+              256
+            ],
+            "source_frame": 5.0
+          },
+          {
+            "index": 2,
+            "atlas": "idle.png",
+            "rect": [
+              517,
+              1,
+              256,
+              256
+            ],
+            "source_frame": 9.0
+          },
+          {
+            "index": 3,
+            "atlas": "idle.png",
+            "rect": [
+              775,
+              1,
+              256,
+              256
+            ],
+            "source_frame": 13.0
+          },
+          {
+            "index": 4,
+            "atlas": "idle.png",
+            "rect": [
+              1033,
+              1,
+              256,
+              256
+            ],
+            "source_frame": 17.0
+          },
+          {
+            "index": 5,
+            "atlas": "idle.png",
+            "rect": [
+              1291,
+              1,
+              256,
+              256
+            ],
+            "source_frame": 21.0
+          },
+          {
+            "index": 6,
+            "atlas": "idle.png",
+            "rect": [
+              1549,
+              1,
+              256,
+              256
+            ],
+            "source_frame": 25.0
+          },
+          {
+            "index": 7,
+            "atlas": "idle.png",
+            "rect": [
+              1807,
+              1,
+              256,
+              256
+            ],
+            "source_frame": 29.0
+          },
+          {
+            "index": 8,
+            "atlas": "idle.png",
+            "rect": [
+              2065,
+              1,
+              256,
+              256
+            ],
+            "source_frame": 33.0
+          },
+          {
+            "index": 9,
+            "atlas": "idle.png",
+            "rect": [
+              2323,
+              1,
+              256,
+              256
+            ],
+            "source_frame": 37.0
+          },
+          {
+            "index": 10,
+            "atlas": "idle.png",
+            "rect": [
+              2581,
+              1,
+              256,
+              256
+            ],
+            "source_frame": 41.0
+          },
+          {
+            "index": 11,
+            "atlas": "idle.png",
+            "rect": [
+              2839,
+              1,
+              256,
+              256
+            ],
+            "source_frame": 45.0
+          },
+          {
+            "index": 12,
+            "atlas": "idle.png",
+            "rect": [
+              3097,
+              1,
+              256,
+              256
+            ],
+            "source_frame": 49.0
+          },
+          {
+            "index": 13,
+            "atlas": "idle.png",
+            "rect": [
+              3355,
+              1,
+              256,
+              256
+            ],
+            "source_frame": 53.0
+          },
+          {
+            "index": 14,
+            "atlas": "idle.png",
+            "rect": [
+              1,
+              259,
+              256,
+              256
+            ],
+            "source_frame": 57.0
+          },
+          {
+            "index": 15,
+            "atlas": "idle.png",
+            "rect": [
+              259,
+              259,
+              256,
+              256
+            ],
+            "source_frame": 61.0
+          },
+          {
+            "index": 16,
+            "atlas": "idle.png",
+            "rect": [
+              517,
+              259,
+              256,
+              256
+            ],
+            "source_frame": 65.0
+          },
+          {
+            "index": 17,
+            "atlas": "idle.png",
+            "rect": [
+              775,
+              259,
+              256,
+              256
+            ],
+            "source_frame": 69.0
+          },
+          {
+            "index": 18,
+            "atlas": "idle.png",
+            "rect": [
+              1033,
+              259,
+              256,
+              256
+            ],
+            "source_frame": 73.0
+          },
+          {
+            "index": 19,
+            "atlas": "idle.png",
+            "rect": [
+              1291,
+              259,
+              256,
+              256
+            ],
+            "source_frame": 77.0
+          },
+          {
+            "index": 20,
+            "atlas": "idle.png",
+            "rect": [
+              1549,
+              259,
+              256,
+              256
+            ],
+            "source_frame": 81.0
+          },
+          {
+            "index": 21,
+            "atlas": "idle.png",
+            "rect": [
+              1807,
+              259,
+              256,
+              256
+            ],
+            "source_frame": 85.0
+          },
+          {
+            "index": 22,
+            "atlas": "idle.png",
+            "rect": [
+              2065,
+              259,
+              256,
+              256
+            ],
+            "source_frame": 89.0
+          },
+          {
+            "index": 23,
+            "atlas": "idle.png",
+            "rect": [
+              2323,
+              259,
+              256,
+              256
+            ],
+            "source_frame": 93.0
+          }
+        ],
+        "NE": [
+          {
+            "index": 0,
+            "atlas": "idle.png",
+            "rect": [
+              2581,
+              259,
+              256,
+              256
+            ],
+            "source_frame": 1.0
+          },
+          {
+            "index": 1,
+            "atlas": "idle.png",
+            "rect": [
+              2839,
+              259,
+              256,
+              256
+            ],
+            "source_frame": 5.0
+          },
+          {
+            "index": 2,
+            "atlas": "idle.png",
+            "rect": [
+              3097,
+              259,
+              256,
+              256
+            ],
+            "source_frame": 9.0
+          },
+          {
+            "index": 3,
+            "atlas": "idle.png",
+            "rect": [
+              3355,
+              259,
+              256,
+              256
+            ],
+            "source_frame": 13.0
+          },
+          {
+            "index": 4,
+            "atlas": "idle.png",
+            "rect": [
+              1,
+              517,
+              256,
+              256
+            ],
+            "source_frame": 17.0
+          },
+          {
+            "index": 5,
+            "atlas": "idle.png",
+            "rect": [
+              259,
+              517,
+              256,
+              256
+            ],
+            "source_frame": 21.0
+          },
+          {
+            "index": 6,
+            "atlas": "idle.png",
+            "rect": [
+              517,
+              517,
+              256,
+              256
+            ],
+            "source_frame": 25.0
+          },
+          {
+            "index": 7,
+            "atlas": "idle.png",
+            "rect": [
+              775,
+              517,
+              256,
+              256
+            ],
+            "source_frame": 29.0
+          },
+          {
+            "index": 8,
+            "atlas": "idle.png",
+            "rect": [
+              1033,
+              517,
+              256,
+              256
+            ],
+            "source_frame": 33.0
+          },
+          {
+            "index": 9,
+            "atlas": "idle.png",
+            "rect": [
+              1291,
+              517,
+              256,
+              256
+            ],
+            "source_frame": 37.0
+          },
+          {
+            "index": 10,
+            "atlas": "idle.png",
+            "rect": [
+              1549,
+              517,
+              256,
+              256
+            ],
+            "source_frame": 41.0
+          },
+          {
+            "index": 11,
+            "atlas": "idle.png",
+            "rect": [
+              1807,
+              517,
+              256,
+              256
+            ],
+            "source_frame": 45.0
+          },
+          {
+            "index": 12,
+            "atlas": "idle.png",
+            "rect": [
+              2065,
+              517,
+              256,
+              256
+            ],
+            "source_frame": 49.0
+          },
+          {
+            "index": 13,
+            "atlas": "idle.png",
+            "rect": [
+              2323,
+              517,
+              256,
+              256
+            ],
+            "source_frame": 53.0
+          },
+          {
+            "index": 14,
+            "atlas": "idle.png",
+            "rect": [
+              2581,
+              517,
+              256,
+              256
+            ],
+            "source_frame": 57.0
+          },
+          {
+            "index": 15,
+            "atlas": "idle.png",
+            "rect": [
+              2839,
+              517,
+              256,
+              256
+            ],
+            "source_frame": 61.0
+          },
+          {
+            "index": 16,
+            "atlas": "idle.png",
+            "rect": [
+              3097,
+              517,
+              256,
+              256
+            ],
+            "source_frame": 65.0
+          },
+          {
+            "index": 17,
+            "atlas": "idle.png",
+            "rect": [
+              3355,
+              517,
+              256,
+              256
+            ],
+            "source_frame": 69.0
+          },
+          {
+            "index": 18,
+            "atlas": "idle.png",
+            "rect": [
+              1,
+              775,
+              256,
+              256
+            ],
+            "source_frame": 73.0
+          },
+          {
+            "index": 19,
+            "atlas": "idle.png",
+            "rect": [
+              259,
+              775,
+              256,
+              256
+            ],
+            "source_frame": 77.0
+          },
+          {
+            "index": 20,
+            "atlas": "idle.png",
+            "rect": [
+              517,
+              775,
+              256,
+              256
+            ],
+            "source_frame": 81.0
+          },
+          {
+            "index": 21,
+            "atlas": "idle.png",
+            "rect": [
+              775,
+              775,
+              256,
+              256
+            ],
+            "source_frame": 85.0
+          },
+          {
+            "index": 22,
+            "atlas": "idle.png",
+            "rect": [
+              1033,
+              775,
+              256,
+              256
+            ],
+            "source_frame": 89.0
+          },
+          {
+            "index": 23,
+            "atlas": "idle.png",
+            "rect": [
+              1291,
+              775,
+              256,
+              256
+            ],
+            "source_frame": 93.0
+          }
+        ],
+        "E": [
+          {
+            "index": 0,
+            "atlas": "idle.png",
+            "rect": [
+              1549,
+              775,
+              256,
+              256
+            ],
+            "source_frame": 1.0
+          },
+          {
+            "index": 1,
+            "atlas": "idle.png",
+            "rect": [
+              1807,
+              775,
+              256,
+              256
+            ],
+            "source_frame": 5.0
+          },
+          {
+            "index": 2,
+            "atlas": "idle.png",
+            "rect": [
+              2065,
+              775,
+              256,
+              256
+            ],
+            "source_frame": 9.0
+          },
+          {
+            "index": 3,
+            "atlas": "idle.png",
+            "rect": [
+              2323,
+              775,
+              256,
+              256
+            ],
+            "source_frame": 13.0
+          },
+          {
+            "index": 4,
+            "atlas": "idle.png",
+            "rect": [
+              2581,
+              775,
+              256,
+              256
+            ],
+            "source_frame": 17.0
+          },
+          {
+            "index": 5,
+            "atlas": "idle.png",
+            "rect": [
+              2839,
+              775,
+              256,
+              256
+            ],
+            "source_frame": 21.0
+          },
+          {
+            "index": 6,
+            "atlas": "idle.png",
+            "rect": [
+              3097,
+              775,
+              256,
+              256
+            ],
+            "source_frame": 25.0
+          },
+          {
+            "index": 7,
+            "atlas": "idle.png",
+            "rect": [
+              3355,
+              775,
+              256,
+              256
+            ],
+            "source_frame": 29.0
+          },
+          {
+            "index": 8,
+            "atlas": "idle.png",
+            "rect": [
+              1,
+              1033,
+              256,
+              256
+            ],
+            "source_frame": 33.0
+          },
+          {
+            "index": 9,
+            "atlas": "idle.png",
+            "rect": [
+              259,
+              1033,
+              256,
+              256
+            ],
+            "source_frame": 37.0
+          },
+          {
+            "index": 10,
+            "atlas": "idle.png",
+            "rect": [
+              517,
+              1033,
+              256,
+              256
+            ],
+            "source_frame": 41.0
+          },
+          {
+            "index": 11,
+            "atlas": "idle.png",
+            "rect": [
+              775,
+              1033,
+              256,
+              256
+            ],
+            "source_frame": 45.0
+          },
+          {
+            "index": 12,
+            "atlas": "idle.png",
+            "rect": [
+              1033,
+              1033,
+              256,
+              256
+            ],
+            "source_frame": 49.0
+          },
+          {
+            "index": 13,
+            "atlas": "idle.png",
+            "rect": [
+              1291,
+              1033,
+              256,
+              256
+            ],
+            "source_frame": 53.0
+          },
+          {
+            "index": 14,
+            "atlas": "idle.png",
+            "rect": [
+              1549,
+              1033,
+              256,
+              256
+            ],
+            "source_frame": 57.0
+          },
+          {
+            "index": 15,
+            "atlas": "idle.png",
+            "rect": [
+              1807,
+              1033,
+              256,
+              256
+            ],
+            "source_frame": 61.0
+          },
+          {
+            "index": 16,
+            "atlas": "idle.png",
+            "rect": [
+              2065,
+              1033,
+              256,
+              256
+            ],
+            "source_frame": 65.0
+          },
+          {
+            "index": 17,
+            "atlas": "idle.png",
+            "rect": [
+              2323,
+              1033,
+              256,
+              256
+            ],
+            "source_frame": 69.0
+          },
+          {
+            "index": 18,
+            "atlas": "idle.png",
+            "rect": [
+              2581,
+              1033,
+              256,
+              256
+            ],
+            "source_frame": 73.0
+          },
+          {
+            "index": 19,
+            "atlas": "idle.png",
+            "rect": [
+              2839,
+              1033,
+              256,
+              256
+            ],
+            "source_frame": 77.0
+          },
+          {
+            "index": 20,
+            "atlas": "idle.png",
+            "rect": [
+              3097,
+              1033,
+              256,
+              256
+            ],
+            "source_frame": 81.0
+          },
+          {
+            "index": 21,
+            "atlas": "idle.png",
+            "rect": [
+              3355,
+              1033,
+              256,
+              256
+            ],
+            "source_frame": 85.0
+          },
+          {
+            "index": 22,
+            "atlas": "idle.png",
+            "rect": [
+              1,
+              1291,
+              256,
+              256
+            ],
+            "source_frame": 89.0
+          },
+          {
+            "index": 23,
+            "atlas": "idle.png",
+            "rect": [
+              259,
+              1291,
+              256,
+              256
+            ],
+            "source_frame": 93.0
+          }
+        ],
+        "SE": [
+          {
+            "index": 0,
+            "atlas": "idle.png",
+            "rect": [
+              517,
+              1291,
+              256,
+              256
+            ],
+            "source_frame": 1.0
+          },
+          {
+            "index": 1,
+            "atlas": "idle.png",
+            "rect": [
+              775,
+              1291,
+              256,
+              256
+            ],
+            "source_frame": 5.0
+          },
+          {
+            "index": 2,
+            "atlas": "idle.png",
+            "rect": [
+              1033,
+              1291,
+              256,
+              256
+            ],
+            "source_frame": 9.0
+          },
+          {
+            "index": 3,
+            "atlas": "idle.png",
+            "rect": [
+              1291,
+              1291,
+              256,
+              256
+            ],
+            "source_frame": 13.0
+          },
+          {
+            "index": 4,
+            "atlas": "idle.png",
+            "rect": [
+              1549,
+              1291,
+              256,
+              256
+            ],
+            "source_frame": 17.0
+          },
+          {
+            "index": 5,
+            "atlas": "idle.png",
+            "rect": [
+              1807,
+              1291,
+              256,
+              256
+            ],
+            "source_frame": 21.0
+          },
+          {
+            "index": 6,
+            "atlas": "idle.png",
+            "rect": [
+              2065,
+              1291,
+              256,
+              256
+            ],
+            "source_frame": 25.0
+          },
+          {
+            "index": 7,
+            "atlas": "idle.png",
+            "rect": [
+              2323,
+              1291,
+              256,
+              256
+            ],
+            "source_frame": 29.0
+          },
+          {
+            "index": 8,
+            "atlas": "idle.png",
+            "rect": [
+              2581,
+              1291,
+              256,
+              256
+            ],
+            "source_frame": 33.0
+          },
+          {
+            "index": 9,
+            "atlas": "idle.png",
+            "rect": [
+              2839,
+              1291,
+              256,
+              256
+            ],
+            "source_frame": 37.0
+          },
+          {
+            "index": 10,
+            "atlas": "idle.png",
+            "rect": [
+              3097,
+              1291,
+              256,
+              256
+            ],
+            "source_frame": 41.0
+          },
+          {
+            "index": 11,
+            "atlas": "idle.png",
+            "rect": [
+              3355,
+              1291,
+              256,
+              256
+            ],
+            "source_frame": 45.0
+          },
+          {
+            "index": 12,
+            "atlas": "idle.png",
+            "rect": [
+              1,
+              1549,
+              256,
+              256
+            ],
+            "source_frame": 49.0
+          },
+          {
+            "index": 13,
+            "atlas": "idle.png",
+            "rect": [
+              259,
+              1549,
+              256,
+              256
+            ],
+            "source_frame": 53.0
+          },
+          {
+            "index": 14,
+            "atlas": "idle.png",
+            "rect": [
+              517,
+              1549,
+              256,
+              256
+            ],
+            "source_frame": 57.0
+          },
+          {
+            "index": 15,
+            "atlas": "idle.png",
+            "rect": [
+              775,
+              1549,
+              256,
+              256
+            ],
+            "source_frame": 61.0
+          },
+          {
+            "index": 16,
+            "atlas": "idle.png",
+            "rect": [
+              1033,
+              1549,
+              256,
+              256
+            ],
+            "source_frame": 65.0
+          },
+          {
+            "index": 17,
+            "atlas": "idle.png",
+            "rect": [
+              1291,
+              1549,
+              256,
+              256
+            ],
+            "source_frame": 69.0
+          },
+          {
+            "index": 18,
+            "atlas": "idle.png",
+            "rect": [
+              1549,
+              1549,
+              256,
+              256
+            ],
+            "source_frame": 73.0
+          },
+          {
+            "index": 19,
+            "atlas": "idle.png",
+            "rect": [
+              1807,
+              1549,
+              256,
+              256
+            ],
+            "source_frame": 77.0
+          },
+          {
+            "index": 20,
+            "atlas": "idle.png",
+            "rect": [
+              2065,
+              1549,
+              256,
+              256
+            ],
+            "source_frame": 81.0
+          },
+          {
+            "index": 21,
+            "atlas": "idle.png",
+            "rect": [
+              2323,
+              1549,
+              256,
+              256
+            ],
+            "source_frame": 85.0
+          },
+          {
+            "index": 22,
+            "atlas": "idle.png",
+            "rect": [
+              2581,
+              1549,
+              256,
+              256
+            ],
+            "source_frame": 89.0
+          },
+          {
+            "index": 23,
+            "atlas": "idle.png",
+            "rect": [
+              2839,
+              1549,
+              256,
+              256
+            ],
+            "source_frame": 93.0
+          }
+        ],
+        "S": [
+          {
+            "index": 0,
+            "atlas": "idle.png",
+            "rect": [
+              3097,
+              1549,
+              256,
+              256
+            ],
+            "source_frame": 1.0
+          },
+          {
+            "index": 1,
+            "atlas": "idle.png",
+            "rect": [
+              3355,
+              1549,
+              256,
+              256
+            ],
+            "source_frame": 5.0
+          },
+          {
+            "index": 2,
+            "atlas": "idle.png",
+            "rect": [
+              1,
+              1807,
+              256,
+              256
+            ],
+            "source_frame": 9.0
+          },
+          {
+            "index": 3,
+            "atlas": "idle.png",
+            "rect": [
+              259,
+              1807,
+              256,
+              256
+            ],
+            "source_frame": 13.0
+          },
+          {
+            "index": 4,
+            "atlas": "idle.png",
+            "rect": [
+              517,
+              1807,
+              256,
+              256
+            ],
+            "source_frame": 17.0
+          },
+          {
+            "index": 5,
+            "atlas": "idle.png",
+            "rect": [
+              775,
+              1807,
+              256,
+              256
+            ],
+            "source_frame": 21.0
+          },
+          {
+            "index": 6,
+            "atlas": "idle.png",
+            "rect": [
+              1033,
+              1807,
+              256,
+              256
+            ],
+            "source_frame": 25.0
+          },
+          {
+            "index": 7,
+            "atlas": "idle.png",
+            "rect": [
+              1291,
+              1807,
+              256,
+              256
+            ],
+            "source_frame": 29.0
+          },
+          {
+            "index": 8,
+            "atlas": "idle.png",
+            "rect": [
+              1549,
+              1807,
+              256,
+              256
+            ],
+            "source_frame": 33.0
+          },
+          {
+            "index": 9,
+            "atlas": "idle.png",
+            "rect": [
+              1807,
+              1807,
+              256,
+              256
+            ],
+            "source_frame": 37.0
+          },
+          {
+            "index": 10,
+            "atlas": "idle.png",
+            "rect": [
+              2065,
+              1807,
+              256,
+              256
+            ],
+            "source_frame": 41.0
+          },
+          {
+            "index": 11,
+            "atlas": "idle.png",
+            "rect": [
+              2323,
+              1807,
+              256,
+              256
+            ],
+            "source_frame": 45.0
+          },
+          {
+            "index": 12,
+            "atlas": "idle.png",
+            "rect": [
+              2581,
+              1807,
+              256,
+              256
+            ],
+            "source_frame": 49.0
+          },
+          {
+            "index": 13,
+            "atlas": "idle.png",
+            "rect": [
+              2839,
+              1807,
+              256,
+              256
+            ],
+            "source_frame": 53.0
+          },
+          {
+            "index": 14,
+            "atlas": "idle.png",
+            "rect": [
+              3097,
+              1807,
+              256,
+              256
+            ],
+            "source_frame": 57.0
+          },
+          {
+            "index": 15,
+            "atlas": "idle.png",
+            "rect": [
+              3355,
+              1807,
+              256,
+              256
+            ],
+            "source_frame": 61.0
+          },
+          {
+            "index": 16,
+            "atlas": "idle.png",
+            "rect": [
+              1,
+              2065,
+              256,
+              256
+            ],
+            "source_frame": 65.0
+          },
+          {
+            "index": 17,
+            "atlas": "idle.png",
+            "rect": [
+              259,
+              2065,
+              256,
+              256
+            ],
+            "source_frame": 69.0
+          },
+          {
+            "index": 18,
+            "atlas": "idle.png",
+            "rect": [
+              517,
+              2065,
+              256,
+              256
+            ],
+            "source_frame": 73.0
+          },
+          {
+            "index": 19,
+            "atlas": "idle.png",
+            "rect": [
+              775,
+              2065,
+              256,
+              256
+            ],
+            "source_frame": 77.0
+          },
+          {
+            "index": 20,
+            "atlas": "idle.png",
+            "rect": [
+              1033,
+              2065,
+              256,
+              256
+            ],
+            "source_frame": 81.0
+          },
+          {
+            "index": 21,
+            "atlas": "idle.png",
+            "rect": [
+              1291,
+              2065,
+              256,
+              256
+            ],
+            "source_frame": 85.0
+          },
+          {
+            "index": 22,
+            "atlas": "idle.png",
+            "rect": [
+              1549,
+              2065,
+              256,
+              256
+            ],
+            "source_frame": 89.0
+          },
+          {
+            "index": 23,
+            "atlas": "idle.png",
+            "rect": [
+              1807,
+              2065,
+              256,
+              256
+            ],
+            "source_frame": 93.0
+          }
+        ],
+        "SW": [
+          {
+            "index": 0,
+            "atlas": "idle.png",
+            "rect": [
+              2065,
+              2065,
+              256,
+              256
+            ],
+            "source_frame": 1.0
+          },
+          {
+            "index": 1,
+            "atlas": "idle.png",
+            "rect": [
+              2323,
+              2065,
+              256,
+              256
+            ],
+            "source_frame": 5.0
+          },
+          {
+            "index": 2,
+            "atlas": "idle.png",
+            "rect": [
+              2581,
+              2065,
+              256,
+              256
+            ],
+            "source_frame": 9.0
+          },
+          {
+            "index": 3,
+            "atlas": "idle.png",
+            "rect": [
+              2839,
+              2065,
+              256,
+              256
+            ],
+            "source_frame": 13.0
+          },
+          {
+            "index": 4,
+            "atlas": "idle.png",
+            "rect": [
+              3097,
+              2065,
+              256,
+              256
+            ],
+            "source_frame": 17.0
+          },
+          {
+            "index": 5,
+            "atlas": "idle.png",
+            "rect": [
+              3355,
+              2065,
+              256,
+              256
+            ],
+            "source_frame": 21.0
+          },
+          {
+            "index": 6,
+            "atlas": "idle.png",
+            "rect": [
+              1,
+              2323,
+              256,
+              256
+            ],
+            "source_frame": 25.0
+          },
+          {
+            "index": 7,
+            "atlas": "idle.png",
+            "rect": [
+              259,
+              2323,
+              256,
+              256
+            ],
+            "source_frame": 29.0
+          },
+          {
+            "index": 8,
+            "atlas": "idle.png",
+            "rect": [
+              517,
+              2323,
+              256,
+              256
+            ],
+            "source_frame": 33.0
+          },
+          {
+            "index": 9,
+            "atlas": "idle.png",
+            "rect": [
+              775,
+              2323,
+              256,
+              256
+            ],
+            "source_frame": 37.0
+          },
+          {
+            "index": 10,
+            "atlas": "idle.png",
+            "rect": [
+              1033,
+              2323,
+              256,
+              256
+            ],
+            "source_frame": 41.0
+          },
+          {
+            "index": 11,
+            "atlas": "idle.png",
+            "rect": [
+              1291,
+              2323,
+              256,
+              256
+            ],
+            "source_frame": 45.0
+          },
+          {
+            "index": 12,
+            "atlas": "idle.png",
+            "rect": [
+              1549,
+              2323,
+              256,
+              256
+            ],
+            "source_frame": 49.0
+          },
+          {
+            "index": 13,
+            "atlas": "idle.png",
+            "rect": [
+              1807,
+              2323,
+              256,
+              256
+            ],
+            "source_frame": 53.0
+          },
+          {
+            "index": 14,
+            "atlas": "idle.png",
+            "rect": [
+              2065,
+              2323,
+              256,
+              256
+            ],
+            "source_frame": 57.0
+          },
+          {
+            "index": 15,
+            "atlas": "idle.png",
+            "rect": [
+              2323,
+              2323,
+              256,
+              256
+            ],
+            "source_frame": 61.0
+          },
+          {
+            "index": 16,
+            "atlas": "idle.png",
+            "rect": [
+              2581,
+              2323,
+              256,
+              256
+            ],
+            "source_frame": 65.0
+          },
+          {
+            "index": 17,
+            "atlas": "idle.png",
+            "rect": [
+              2839,
+              2323,
+              256,
+              256
+            ],
+            "source_frame": 69.0
+          },
+          {
+            "index": 18,
+            "atlas": "idle.png",
+            "rect": [
+              3097,
+              2323,
+              256,
+              256
+            ],
+            "source_frame": 73.0
+          },
+          {
+            "index": 19,
+            "atlas": "idle.png",
+            "rect": [
+              3355,
+              2323,
+              256,
+              256
+            ],
+            "source_frame": 77.0
+          },
+          {
+            "index": 20,
+            "atlas": "idle.png",
+            "rect": [
+              1,
+              2581,
+              256,
+              256
+            ],
+            "source_frame": 81.0
+          },
+          {
+            "index": 21,
+            "atlas": "idle.png",
+            "rect": [
+              259,
+              2581,
+              256,
+              256
+            ],
+            "source_frame": 85.0
+          },
+          {
+            "index": 22,
+            "atlas": "idle.png",
+            "rect": [
+              517,
+              2581,
+              256,
+              256
+            ],
+            "source_frame": 89.0
+          },
+          {
+            "index": 23,
+            "atlas": "idle.png",
+            "rect": [
+              775,
+              2581,
+              256,
+              256
+            ],
+            "source_frame": 93.0
+          }
+        ],
+        "W": [
+          {
+            "index": 0,
+            "atlas": "idle.png",
+            "rect": [
+              1033,
+              2581,
+              256,
+              256
+            ],
+            "source_frame": 1.0
+          },
+          {
+            "index": 1,
+            "atlas": "idle.png",
+            "rect": [
+              1291,
+              2581,
+              256,
+              256
+            ],
+            "source_frame": 5.0
+          },
+          {
+            "index": 2,
+            "atlas": "idle.png",
+            "rect": [
+              1549,
+              2581,
+              256,
+              256
+            ],
+            "source_frame": 9.0
+          },
+          {
+            "index": 3,
+            "atlas": "idle.png",
+            "rect": [
+              1807,
+              2581,
+              256,
+              256
+            ],
+            "source_frame": 13.0
+          },
+          {
+            "index": 4,
+            "atlas": "idle.png",
+            "rect": [
+              2065,
+              2581,
+              256,
+              256
+            ],
+            "source_frame": 17.0
+          },
+          {
+            "index": 5,
+            "atlas": "idle.png",
+            "rect": [
+              2323,
+              2581,
+              256,
+              256
+            ],
+            "source_frame": 21.0
+          },
+          {
+            "index": 6,
+            "atlas": "idle.png",
+            "rect": [
+              2581,
+              2581,
+              256,
+              256
+            ],
+            "source_frame": 25.0
+          },
+          {
+            "index": 7,
+            "atlas": "idle.png",
+            "rect": [
+              2839,
+              2581,
+              256,
+              256
+            ],
+            "source_frame": 29.0
+          },
+          {
+            "index": 8,
+            "atlas": "idle.png",
+            "rect": [
+              3097,
+              2581,
+              256,
+              256
+            ],
+            "source_frame": 33.0
+          },
+          {
+            "index": 9,
+            "atlas": "idle.png",
+            "rect": [
+              3355,
+              2581,
+              256,
+              256
+            ],
+            "source_frame": 37.0
+          },
+          {
+            "index": 10,
+            "atlas": "idle.png",
+            "rect": [
+              1,
+              2839,
+              256,
+              256
+            ],
+            "source_frame": 41.0
+          },
+          {
+            "index": 11,
+            "atlas": "idle.png",
+            "rect": [
+              259,
+              2839,
+              256,
+              256
+            ],
+            "source_frame": 45.0
+          },
+          {
+            "index": 12,
+            "atlas": "idle.png",
+            "rect": [
+              517,
+              2839,
+              256,
+              256
+            ],
+            "source_frame": 49.0
+          },
+          {
+            "index": 13,
+            "atlas": "idle.png",
+            "rect": [
+              775,
+              2839,
+              256,
+              256
+            ],
+            "source_frame": 53.0
+          },
+          {
+            "index": 14,
+            "atlas": "idle.png",
+            "rect": [
+              1033,
+              2839,
+              256,
+              256
+            ],
+            "source_frame": 57.0
+          },
+          {
+            "index": 15,
+            "atlas": "idle.png",
+            "rect": [
+              1291,
+              2839,
+              256,
+              256
+            ],
+            "source_frame": 61.0
+          },
+          {
+            "index": 16,
+            "atlas": "idle.png",
+            "rect": [
+              1549,
+              2839,
+              256,
+              256
+            ],
+            "source_frame": 65.0
+          },
+          {
+            "index": 17,
+            "atlas": "idle.png",
+            "rect": [
+              1807,
+              2839,
+              256,
+              256
+            ],
+            "source_frame": 69.0
+          },
+          {
+            "index": 18,
+            "atlas": "idle.png",
+            "rect": [
+              2065,
+              2839,
+              256,
+              256
+            ],
+            "source_frame": 73.0
+          },
+          {
+            "index": 19,
+            "atlas": "idle.png",
+            "rect": [
+              2323,
+              2839,
+              256,
+              256
+            ],
+            "source_frame": 77.0
+          },
+          {
+            "index": 20,
+            "atlas": "idle.png",
+            "rect": [
+              2581,
+              2839,
+              256,
+              256
+            ],
+            "source_frame": 81.0
+          },
+          {
+            "index": 21,
+            "atlas": "idle.png",
+            "rect": [
+              2839,
+              2839,
+              256,
+              256
+            ],
+            "source_frame": 85.0
+          },
+          {
+            "index": 22,
+            "atlas": "idle.png",
+            "rect": [
+              3097,
+              2839,
+              256,
+              256
+            ],
+            "source_frame": 89.0
+          },
+          {
+            "index": 23,
+            "atlas": "idle.png",
+            "rect": [
+              3355,
+              2839,
+              256,
+              256
+            ],
+            "source_frame": 93.0
+          }
+        ],
+        "NW": [
+          {
+            "index": 0,
+            "atlas": "idle.png",
+            "rect": [
+              1,
+              3097,
+              256,
+              256
+            ],
+            "source_frame": 1.0
+          },
+          {
+            "index": 1,
+            "atlas": "idle.png",
+            "rect": [
+              259,
+              3097,
+              256,
+              256
+            ],
+            "source_frame": 5.0
+          },
+          {
+            "index": 2,
+            "atlas": "idle.png",
+            "rect": [
+              517,
+              3097,
+              256,
+              256
+            ],
+            "source_frame": 9.0
+          },
+          {
+            "index": 3,
+            "atlas": "idle.png",
+            "rect": [
+              775,
+              3097,
+              256,
+              256
+            ],
+            "source_frame": 13.0
+          },
+          {
+            "index": 4,
+            "atlas": "idle.png",
+            "rect": [
+              1033,
+              3097,
+              256,
+              256
+            ],
+            "source_frame": 17.0
+          },
+          {
+            "index": 5,
+            "atlas": "idle.png",
+            "rect": [
+              1291,
+              3097,
+              256,
+              256
+            ],
+            "source_frame": 21.0
+          },
+          {
+            "index": 6,
+            "atlas": "idle.png",
+            "rect": [
+              1549,
+              3097,
+              256,
+              256
+            ],
+            "source_frame": 25.0
+          },
+          {
+            "index": 7,
+            "atlas": "idle.png",
+            "rect": [
+              1807,
+              3097,
+              256,
+              256
+            ],
+            "source_frame": 29.0
+          },
+          {
+            "index": 8,
+            "atlas": "idle.png",
+            "rect": [
+              2065,
+              3097,
+              256,
+              256
+            ],
+            "source_frame": 33.0
+          },
+          {
+            "index": 9,
+            "atlas": "idle.png",
+            "rect": [
+              2323,
+              3097,
+              256,
+              256
+            ],
+            "source_frame": 37.0
+          },
+          {
+            "index": 10,
+            "atlas": "idle.png",
+            "rect": [
+              2581,
+              3097,
+              256,
+              256
+            ],
+            "source_frame": 41.0
+          },
+          {
+            "index": 11,
+            "atlas": "idle.png",
+            "rect": [
+              2839,
+              3097,
+              256,
+              256
+            ],
+            "source_frame": 45.0
+          },
+          {
+            "index": 12,
+            "atlas": "idle.png",
+            "rect": [
+              3097,
+              3097,
+              256,
+              256
+            ],
+            "source_frame": 49.0
+          },
+          {
+            "index": 13,
+            "atlas": "idle.png",
+            "rect": [
+              3355,
+              3097,
+              256,
+              256
+            ],
+            "source_frame": 53.0
+          },
+          {
+            "index": 14,
+            "atlas": "idle.png",
+            "rect": [
+              1,
+              3355,
+              256,
+              256
+            ],
+            "source_frame": 57.0
+          },
+          {
+            "index": 15,
+            "atlas": "idle.png",
+            "rect": [
+              259,
+              3355,
+              256,
+              256
+            ],
+            "source_frame": 61.0
+          },
+          {
+            "index": 16,
+            "atlas": "idle.png",
+            "rect": [
+              517,
+              3355,
+              256,
+              256
+            ],
+            "source_frame": 65.0
+          },
+          {
+            "index": 17,
+            "atlas": "idle.png",
+            "rect": [
+              775,
+              3355,
+              256,
+              256
+            ],
+            "source_frame": 69.0
+          },
+          {
+            "index": 18,
+            "atlas": "idle.png",
+            "rect": [
+              1033,
+              3355,
+              256,
+              256
+            ],
+            "source_frame": 73.0
+          },
+          {
+            "index": 19,
+            "atlas": "idle.png",
+            "rect": [
+              1291,
+              3355,
+              256,
+              256
+            ],
+            "source_frame": 77.0
+          },
+          {
+            "index": 20,
+            "atlas": "idle.png",
+            "rect": [
+              1549,
+              3355,
+              256,
+              256
+            ],
+            "source_frame": 81.0
+          },
+          {
+            "index": 21,
+            "atlas": "idle.png",
+            "rect": [
+              1807,
+              3355,
+              256,
+              256
+            ],
+            "source_frame": 85.0
+          },
+          {
+            "index": 22,
+            "atlas": "idle.png",
+            "rect": [
+              2065,
+              3355,
+              256,
+              256
+            ],
+            "source_frame": 89.0
+          },
+          {
+            "index": 23,
+            "atlas": "idle.png",
+            "rect": [
+              2323,
+              3355,
+              256,
+              256
+            ],
+            "source_frame": 93.0
+          }
+        ]
+      }
+    },
+    "Run": {
+      "fps": 24,
+      "loop": true,
+      "frame_count": 18,
+      "directions": {
+        "N": [
+          {
+            "index": 0,
+            "atlas": "run.png",
+            "rect": [
+              1,
+              1,
+              256,
+              256
+            ],
+            "source_frame": 1.0
+          },
+          {
+            "index": 1,
+            "atlas": "run.png",
+            "rect": [
+              259,
+              1,
+              256,
+              256
+            ],
+            "source_frame": 3.0
+          },
+          {
+            "index": 2,
+            "atlas": "run.png",
+            "rect": [
+              517,
+              1,
+              256,
+              256
+            ],
+            "source_frame": 5.0
+          },
+          {
+            "index": 3,
+            "atlas": "run.png",
+            "rect": [
+              775,
+              1,
+              256,
+              256
+            ],
+            "source_frame": 7.0
+          },
+          {
+            "index": 4,
+            "atlas": "run.png",
+            "rect": [
+              1033,
+              1,
+              256,
+              256
+            ],
+            "source_frame": 9.0
+          },
+          {
+            "index": 5,
+            "atlas": "run.png",
+            "rect": [
+              1291,
+              1,
+              256,
+              256
+            ],
+            "source_frame": 11.0
+          },
+          {
+            "index": 6,
+            "atlas": "run.png",
+            "rect": [
+              1549,
+              1,
+              256,
+              256
+            ],
+            "source_frame": 13.0
+          },
+          {
+            "index": 7,
+            "atlas": "run.png",
+            "rect": [
+              1807,
+              1,
+              256,
+              256
+            ],
+            "source_frame": 15.0
+          },
+          {
+            "index": 8,
+            "atlas": "run.png",
+            "rect": [
+              2065,
+              1,
+              256,
+              256
+            ],
+            "source_frame": 17.0
+          },
+          {
+            "index": 9,
+            "atlas": "run.png",
+            "rect": [
+              2323,
+              1,
+              256,
+              256
+            ],
+            "source_frame": 19.0
+          },
+          {
+            "index": 10,
+            "atlas": "run.png",
+            "rect": [
+              2581,
+              1,
+              256,
+              256
+            ],
+            "source_frame": 21.0
+          },
+          {
+            "index": 11,
+            "atlas": "run.png",
+            "rect": [
+              2839,
+              1,
+              256,
+              256
+            ],
+            "source_frame": 23.0
+          },
+          {
+            "index": 12,
+            "atlas": "run.png",
+            "rect": [
+              1,
+              259,
+              256,
+              256
+            ],
+            "source_frame": 25.0
+          },
+          {
+            "index": 13,
+            "atlas": "run.png",
+            "rect": [
+              259,
+              259,
+              256,
+              256
+            ],
+            "source_frame": 27.0
+          },
+          {
+            "index": 14,
+            "atlas": "run.png",
+            "rect": [
+              517,
+              259,
+              256,
+              256
+            ],
+            "source_frame": 29.0
+          },
+          {
+            "index": 15,
+            "atlas": "run.png",
+            "rect": [
+              775,
+              259,
+              256,
+              256
+            ],
+            "source_frame": 31.0
+          },
+          {
+            "index": 16,
+            "atlas": "run.png",
+            "rect": [
+              1033,
+              259,
+              256,
+              256
+            ],
+            "source_frame": 33.0
+          },
+          {
+            "index": 17,
+            "atlas": "run.png",
+            "rect": [
+              1291,
+              259,
+              256,
+              256
+            ],
+            "source_frame": 35.0
+          }
+        ],
+        "NE": [
+          {
+            "index": 0,
+            "atlas": "run.png",
+            "rect": [
+              1549,
+              259,
+              256,
+              256
+            ],
+            "source_frame": 1.0
+          },
+          {
+            "index": 1,
+            "atlas": "run.png",
+            "rect": [
+              1807,
+              259,
+              256,
+              256
+            ],
+            "source_frame": 3.0
+          },
+          {
+            "index": 2,
+            "atlas": "run.png",
+            "rect": [
+              2065,
+              259,
+              256,
+              256
+            ],
+            "source_frame": 5.0
+          },
+          {
+            "index": 3,
+            "atlas": "run.png",
+            "rect": [
+              2323,
+              259,
+              256,
+              256
+            ],
+            "source_frame": 7.0
+          },
+          {
+            "index": 4,
+            "atlas": "run.png",
+            "rect": [
+              2581,
+              259,
+              256,
+              256
+            ],
+            "source_frame": 9.0
+          },
+          {
+            "index": 5,
+            "atlas": "run.png",
+            "rect": [
+              2839,
+              259,
+              256,
+              256
+            ],
+            "source_frame": 11.0
+          },
+          {
+            "index": 6,
+            "atlas": "run.png",
+            "rect": [
+              1,
+              517,
+              256,
+              256
+            ],
+            "source_frame": 13.0
+          },
+          {
+            "index": 7,
+            "atlas": "run.png",
+            "rect": [
+              259,
+              517,
+              256,
+              256
+            ],
+            "source_frame": 15.0
+          },
+          {
+            "index": 8,
+            "atlas": "run.png",
+            "rect": [
+              517,
+              517,
+              256,
+              256
+            ],
+            "source_frame": 17.0
+          },
+          {
+            "index": 9,
+            "atlas": "run.png",
+            "rect": [
+              775,
+              517,
+              256,
+              256
+            ],
+            "source_frame": 19.0
+          },
+          {
+            "index": 10,
+            "atlas": "run.png",
+            "rect": [
+              1033,
+              517,
+              256,
+              256
+            ],
+            "source_frame": 21.0
+          },
+          {
+            "index": 11,
+            "atlas": "run.png",
+            "rect": [
+              1291,
+              517,
+              256,
+              256
+            ],
+            "source_frame": 23.0
+          },
+          {
+            "index": 12,
+            "atlas": "run.png",
+            "rect": [
+              1549,
+              517,
+              256,
+              256
+            ],
+            "source_frame": 25.0
+          },
+          {
+            "index": 13,
+            "atlas": "run.png",
+            "rect": [
+              1807,
+              517,
+              256,
+              256
+            ],
+            "source_frame": 27.0
+          },
+          {
+            "index": 14,
+            "atlas": "run.png",
+            "rect": [
+              2065,
+              517,
+              256,
+              256
+            ],
+            "source_frame": 29.0
+          },
+          {
+            "index": 15,
+            "atlas": "run.png",
+            "rect": [
+              2323,
+              517,
+              256,
+              256
+            ],
+            "source_frame": 31.0
+          },
+          {
+            "index": 16,
+            "atlas": "run.png",
+            "rect": [
+              2581,
+              517,
+              256,
+              256
+            ],
+            "source_frame": 33.0
+          },
+          {
+            "index": 17,
+            "atlas": "run.png",
+            "rect": [
+              2839,
+              517,
+              256,
+              256
+            ],
+            "source_frame": 35.0
+          }
+        ],
+        "E": [
+          {
+            "index": 0,
+            "atlas": "run.png",
+            "rect": [
+              1,
+              775,
+              256,
+              256
+            ],
+            "source_frame": 1.0
+          },
+          {
+            "index": 1,
+            "atlas": "run.png",
+            "rect": [
+              259,
+              775,
+              256,
+              256
+            ],
+            "source_frame": 3.0
+          },
+          {
+            "index": 2,
+            "atlas": "run.png",
+            "rect": [
+              517,
+              775,
+              256,
+              256
+            ],
+            "source_frame": 5.0
+          },
+          {
+            "index": 3,
+            "atlas": "run.png",
+            "rect": [
+              775,
+              775,
+              256,
+              256
+            ],
+            "source_frame": 7.0
+          },
+          {
+            "index": 4,
+            "atlas": "run.png",
+            "rect": [
+              1033,
+              775,
+              256,
+              256
+            ],
+            "source_frame": 9.0
+          },
+          {
+            "index": 5,
+            "atlas": "run.png",
+            "rect": [
+              1291,
+              775,
+              256,
+              256
+            ],
+            "source_frame": 11.0
+          },
+          {
+            "index": 6,
+            "atlas": "run.png",
+            "rect": [
+              1549,
+              775,
+              256,
+              256
+            ],
+            "source_frame": 13.0
+          },
+          {
+            "index": 7,
+            "atlas": "run.png",
+            "rect": [
+              1807,
+              775,
+              256,
+              256
+            ],
+            "source_frame": 15.0
+          },
+          {
+            "index": 8,
+            "atlas": "run.png",
+            "rect": [
+              2065,
+              775,
+              256,
+              256
+            ],
+            "source_frame": 17.0
+          },
+          {
+            "index": 9,
+            "atlas": "run.png",
+            "rect": [
+              2323,
+              775,
+              256,
+              256
+            ],
+            "source_frame": 19.0
+          },
+          {
+            "index": 10,
+            "atlas": "run.png",
+            "rect": [
+              2581,
+              775,
+              256,
+              256
+            ],
+            "source_frame": 21.0
+          },
+          {
+            "index": 11,
+            "atlas": "run.png",
+            "rect": [
+              2839,
+              775,
+              256,
+              256
+            ],
+            "source_frame": 23.0
+          },
+          {
+            "index": 12,
+            "atlas": "run.png",
+            "rect": [
+              1,
+              1033,
+              256,
+              256
+            ],
+            "source_frame": 25.0
+          },
+          {
+            "index": 13,
+            "atlas": "run.png",
+            "rect": [
+              259,
+              1033,
+              256,
+              256
+            ],
+            "source_frame": 27.0
+          },
+          {
+            "index": 14,
+            "atlas": "run.png",
+            "rect": [
+              517,
+              1033,
+              256,
+              256
+            ],
+            "source_frame": 29.0
+          },
+          {
+            "index": 15,
+            "atlas": "run.png",
+            "rect": [
+              775,
+              1033,
+              256,
+              256
+            ],
+            "source_frame": 31.0
+          },
+          {
+            "index": 16,
+            "atlas": "run.png",
+            "rect": [
+              1033,
+              1033,
+              256,
+              256
+            ],
+            "source_frame": 33.0
+          },
+          {
+            "index": 17,
+            "atlas": "run.png",
+            "rect": [
+              1291,
+              1033,
+              256,
+              256
+            ],
+            "source_frame": 35.0
+          }
+        ],
+        "SE": [
+          {
+            "index": 0,
+            "atlas": "run.png",
+            "rect": [
+              1549,
+              1033,
+              256,
+              256
+            ],
+            "source_frame": 1.0
+          },
+          {
+            "index": 1,
+            "atlas": "run.png",
+            "rect": [
+              1807,
+              1033,
+              256,
+              256
+            ],
+            "source_frame": 3.0
+          },
+          {
+            "index": 2,
+            "atlas": "run.png",
+            "rect": [
+              2065,
+              1033,
+              256,
+              256
+            ],
+            "source_frame": 5.0
+          },
+          {
+            "index": 3,
+            "atlas": "run.png",
+            "rect": [
+              2323,
+              1033,
+              256,
+              256
+            ],
+            "source_frame": 7.0
+          },
+          {
+            "index": 4,
+            "atlas": "run.png",
+            "rect": [
+              2581,
+              1033,
+              256,
+              256
+            ],
+            "source_frame": 9.0
+          },
+          {
+            "index": 5,
+            "atlas": "run.png",
+            "rect": [
+              2839,
+              1033,
+              256,
+              256
+            ],
+            "source_frame": 11.0
+          },
+          {
+            "index": 6,
+            "atlas": "run.png",
+            "rect": [
+              1,
+              1291,
+              256,
+              256
+            ],
+            "source_frame": 13.0
+          },
+          {
+            "index": 7,
+            "atlas": "run.png",
+            "rect": [
+              259,
+              1291,
+              256,
+              256
+            ],
+            "source_frame": 15.0
+          },
+          {
+            "index": 8,
+            "atlas": "run.png",
+            "rect": [
+              517,
+              1291,
+              256,
+              256
+            ],
+            "source_frame": 17.0
+          },
+          {
+            "index": 9,
+            "atlas": "run.png",
+            "rect": [
+              775,
+              1291,
+              256,
+              256
+            ],
+            "source_frame": 19.0
+          },
+          {
+            "index": 10,
+            "atlas": "run.png",
+            "rect": [
+              1033,
+              1291,
+              256,
+              256
+            ],
+            "source_frame": 21.0
+          },
+          {
+            "index": 11,
+            "atlas": "run.png",
+            "rect": [
+              1291,
+              1291,
+              256,
+              256
+            ],
+            "source_frame": 23.0
+          },
+          {
+            "index": 12,
+            "atlas": "run.png",
+            "rect": [
+              1549,
+              1291,
+              256,
+              256
+            ],
+            "source_frame": 25.0
+          },
+          {
+            "index": 13,
+            "atlas": "run.png",
+            "rect": [
+              1807,
+              1291,
+              256,
+              256
+            ],
+            "source_frame": 27.0
+          },
+          {
+            "index": 14,
+            "atlas": "run.png",
+            "rect": [
+              2065,
+              1291,
+              256,
+              256
+            ],
+            "source_frame": 29.0
+          },
+          {
+            "index": 15,
+            "atlas": "run.png",
+            "rect": [
+              2323,
+              1291,
+              256,
+              256
+            ],
+            "source_frame": 31.0
+          },
+          {
+            "index": 16,
+            "atlas": "run.png",
+            "rect": [
+              2581,
+              1291,
+              256,
+              256
+            ],
+            "source_frame": 33.0
+          },
+          {
+            "index": 17,
+            "atlas": "run.png",
+            "rect": [
+              2839,
+              1291,
+              256,
+              256
+            ],
+            "source_frame": 35.0
+          }
+        ],
+        "S": [
+          {
+            "index": 0,
+            "atlas": "run.png",
+            "rect": [
+              1,
+              1549,
+              256,
+              256
+            ],
+            "source_frame": 1.0
+          },
+          {
+            "index": 1,
+            "atlas": "run.png",
+            "rect": [
+              259,
+              1549,
+              256,
+              256
+            ],
+            "source_frame": 3.0
+          },
+          {
+            "index": 2,
+            "atlas": "run.png",
+            "rect": [
+              517,
+              1549,
+              256,
+              256
+            ],
+            "source_frame": 5.0
+          },
+          {
+            "index": 3,
+            "atlas": "run.png",
+            "rect": [
+              775,
+              1549,
+              256,
+              256
+            ],
+            "source_frame": 7.0
+          },
+          {
+            "index": 4,
+            "atlas": "run.png",
+            "rect": [
+              1033,
+              1549,
+              256,
+              256
+            ],
+            "source_frame": 9.0
+          },
+          {
+            "index": 5,
+            "atlas": "run.png",
+            "rect": [
+              1291,
+              1549,
+              256,
+              256
+            ],
+            "source_frame": 11.0
+          },
+          {
+            "index": 6,
+            "atlas": "run.png",
+            "rect": [
+              1549,
+              1549,
+              256,
+              256
+            ],
+            "source_frame": 13.0
+          },
+          {
+            "index": 7,
+            "atlas": "run.png",
+            "rect": [
+              1807,
+              1549,
+              256,
+              256
+            ],
+            "source_frame": 15.0
+          },
+          {
+            "index": 8,
+            "atlas": "run.png",
+            "rect": [
+              2065,
+              1549,
+              256,
+              256
+            ],
+            "source_frame": 17.0
+          },
+          {
+            "index": 9,
+            "atlas": "run.png",
+            "rect": [
+              2323,
+              1549,
+              256,
+              256
+            ],
+            "source_frame": 19.0
+          },
+          {
+            "index": 10,
+            "atlas": "run.png",
+            "rect": [
+              2581,
+              1549,
+              256,
+              256
+            ],
+            "source_frame": 21.0
+          },
+          {
+            "index": 11,
+            "atlas": "run.png",
+            "rect": [
+              2839,
+              1549,
+              256,
+              256
+            ],
+            "source_frame": 23.0
+          },
+          {
+            "index": 12,
+            "atlas": "run.png",
+            "rect": [
+              1,
+              1807,
+              256,
+              256
+            ],
+            "source_frame": 25.0
+          },
+          {
+            "index": 13,
+            "atlas": "run.png",
+            "rect": [
+              259,
+              1807,
+              256,
+              256
+            ],
+            "source_frame": 27.0
+          },
+          {
+            "index": 14,
+            "atlas": "run.png",
+            "rect": [
+              517,
+              1807,
+              256,
+              256
+            ],
+            "source_frame": 29.0
+          },
+          {
+            "index": 15,
+            "atlas": "run.png",
+            "rect": [
+              775,
+              1807,
+              256,
+              256
+            ],
+            "source_frame": 31.0
+          },
+          {
+            "index": 16,
+            "atlas": "run.png",
+            "rect": [
+              1033,
+              1807,
+              256,
+              256
+            ],
+            "source_frame": 33.0
+          },
+          {
+            "index": 17,
+            "atlas": "run.png",
+            "rect": [
+              1291,
+              1807,
+              256,
+              256
+            ],
+            "source_frame": 35.0
+          }
+        ],
+        "SW": [
+          {
+            "index": 0,
+            "atlas": "run.png",
+            "rect": [
+              1549,
+              1807,
+              256,
+              256
+            ],
+            "source_frame": 1.0
+          },
+          {
+            "index": 1,
+            "atlas": "run.png",
+            "rect": [
+              1807,
+              1807,
+              256,
+              256
+            ],
+            "source_frame": 3.0
+          },
+          {
+            "index": 2,
+            "atlas": "run.png",
+            "rect": [
+              2065,
+              1807,
+              256,
+              256
+            ],
+            "source_frame": 5.0
+          },
+          {
+            "index": 3,
+            "atlas": "run.png",
+            "rect": [
+              2323,
+              1807,
+              256,
+              256
+            ],
+            "source_frame": 7.0
+          },
+          {
+            "index": 4,
+            "atlas": "run.png",
+            "rect": [
+              2581,
+              1807,
+              256,
+              256
+            ],
+            "source_frame": 9.0
+          },
+          {
+            "index": 5,
+            "atlas": "run.png",
+            "rect": [
+              2839,
+              1807,
+              256,
+              256
+            ],
+            "source_frame": 11.0
+          },
+          {
+            "index": 6,
+            "atlas": "run.png",
+            "rect": [
+              1,
+              2065,
+              256,
+              256
+            ],
+            "source_frame": 13.0
+          },
+          {
+            "index": 7,
+            "atlas": "run.png",
+            "rect": [
+              259,
+              2065,
+              256,
+              256
+            ],
+            "source_frame": 15.0
+          },
+          {
+            "index": 8,
+            "atlas": "run.png",
+            "rect": [
+              517,
+              2065,
+              256,
+              256
+            ],
+            "source_frame": 17.0
+          },
+          {
+            "index": 9,
+            "atlas": "run.png",
+            "rect": [
+              775,
+              2065,
+              256,
+              256
+            ],
+            "source_frame": 19.0
+          },
+          {
+            "index": 10,
+            "atlas": "run.png",
+            "rect": [
+              1033,
+              2065,
+              256,
+              256
+            ],
+            "source_frame": 21.0
+          },
+          {
+            "index": 11,
+            "atlas": "run.png",
+            "rect": [
+              1291,
+              2065,
+              256,
+              256
+            ],
+            "source_frame": 23.0
+          },
+          {
+            "index": 12,
+            "atlas": "run.png",
+            "rect": [
+              1549,
+              2065,
+              256,
+              256
+            ],
+            "source_frame": 25.0
+          },
+          {
+            "index": 13,
+            "atlas": "run.png",
+            "rect": [
+              1807,
+              2065,
+              256,
+              256
+            ],
+            "source_frame": 27.0
+          },
+          {
+            "index": 14,
+            "atlas": "run.png",
+            "rect": [
+              2065,
+              2065,
+              256,
+              256
+            ],
+            "source_frame": 29.0
+          },
+          {
+            "index": 15,
+            "atlas": "run.png",
+            "rect": [
+              2323,
+              2065,
+              256,
+              256
+            ],
+            "source_frame": 31.0
+          },
+          {
+            "index": 16,
+            "atlas": "run.png",
+            "rect": [
+              2581,
+              2065,
+              256,
+              256
+            ],
+            "source_frame": 33.0
+          },
+          {
+            "index": 17,
+            "atlas": "run.png",
+            "rect": [
+              2839,
+              2065,
+              256,
+              256
+            ],
+            "source_frame": 35.0
+          }
+        ],
+        "W": [
+          {
+            "index": 0,
+            "atlas": "run.png",
+            "rect": [
+              1,
+              2323,
+              256,
+              256
+            ],
+            "source_frame": 1.0
+          },
+          {
+            "index": 1,
+            "atlas": "run.png",
+            "rect": [
+              259,
+              2323,
+              256,
+              256
+            ],
+            "source_frame": 3.0
+          },
+          {
+            "index": 2,
+            "atlas": "run.png",
+            "rect": [
+              517,
+              2323,
+              256,
+              256
+            ],
+            "source_frame": 5.0
+          },
+          {
+            "index": 3,
+            "atlas": "run.png",
+            "rect": [
+              775,
+              2323,
+              256,
+              256
+            ],
+            "source_frame": 7.0
+          },
+          {
+            "index": 4,
+            "atlas": "run.png",
+            "rect": [
+              1033,
+              2323,
+              256,
+              256
+            ],
+            "source_frame": 9.0
+          },
+          {
+            "index": 5,
+            "atlas": "run.png",
+            "rect": [
+              1291,
+              2323,
+              256,
+              256
+            ],
+            "source_frame": 11.0
+          },
+          {
+            "index": 6,
+            "atlas": "run.png",
+            "rect": [
+              1549,
+              2323,
+              256,
+              256
+            ],
+            "source_frame": 13.0
+          },
+          {
+            "index": 7,
+            "atlas": "run.png",
+            "rect": [
+              1807,
+              2323,
+              256,
+              256
+            ],
+            "source_frame": 15.0
+          },
+          {
+            "index": 8,
+            "atlas": "run.png",
+            "rect": [
+              2065,
+              2323,
+              256,
+              256
+            ],
+            "source_frame": 17.0
+          },
+          {
+            "index": 9,
+            "atlas": "run.png",
+            "rect": [
+              2323,
+              2323,
+              256,
+              256
+            ],
+            "source_frame": 19.0
+          },
+          {
+            "index": 10,
+            "atlas": "run.png",
+            "rect": [
+              2581,
+              2323,
+              256,
+              256
+            ],
+            "source_frame": 21.0
+          },
+          {
+            "index": 11,
+            "atlas": "run.png",
+            "rect": [
+              2839,
+              2323,
+              256,
+              256
+            ],
+            "source_frame": 23.0
+          },
+          {
+            "index": 12,
+            "atlas": "run.png",
+            "rect": [
+              1,
+              2581,
+              256,
+              256
+            ],
+            "source_frame": 25.0
+          },
+          {
+            "index": 13,
+            "atlas": "run.png",
+            "rect": [
+              259,
+              2581,
+              256,
+              256
+            ],
+            "source_frame": 27.0
+          },
+          {
+            "index": 14,
+            "atlas": "run.png",
+            "rect": [
+              517,
+              2581,
+              256,
+              256
+            ],
+            "source_frame": 29.0
+          },
+          {
+            "index": 15,
+            "atlas": "run.png",
+            "rect": [
+              775,
+              2581,
+              256,
+              256
+            ],
+            "source_frame": 31.0
+          },
+          {
+            "index": 16,
+            "atlas": "run.png",
+            "rect": [
+              1033,
+              2581,
+              256,
+              256
+            ],
+            "source_frame": 33.0
+          },
+          {
+            "index": 17,
+            "atlas": "run.png",
+            "rect": [
+              1291,
+              2581,
+              256,
+              256
+            ],
+            "source_frame": 35.0
+          }
+        ],
+        "NW": [
+          {
+            "index": 0,
+            "atlas": "run.png",
+            "rect": [
+              1549,
+              2581,
+              256,
+              256
+            ],
+            "source_frame": 1.0
+          },
+          {
+            "index": 1,
+            "atlas": "run.png",
+            "rect": [
+              1807,
+              2581,
+              256,
+              256
+            ],
+            "source_frame": 3.0
+          },
+          {
+            "index": 2,
+            "atlas": "run.png",
+            "rect": [
+              2065,
+              2581,
+              256,
+              256
+            ],
+            "source_frame": 5.0
+          },
+          {
+            "index": 3,
+            "atlas": "run.png",
+            "rect": [
+              2323,
+              2581,
+              256,
+              256
+            ],
+            "source_frame": 7.0
+          },
+          {
+            "index": 4,
+            "atlas": "run.png",
+            "rect": [
+              2581,
+              2581,
+              256,
+              256
+            ],
+            "source_frame": 9.0
+          },
+          {
+            "index": 5,
+            "atlas": "run.png",
+            "rect": [
+              2839,
+              2581,
+              256,
+              256
+            ],
+            "source_frame": 11.0
+          },
+          {
+            "index": 6,
+            "atlas": "run.png",
+            "rect": [
+              1,
+              2839,
+              256,
+              256
+            ],
+            "source_frame": 13.0
+          },
+          {
+            "index": 7,
+            "atlas": "run.png",
+            "rect": [
+              259,
+              2839,
+              256,
+              256
+            ],
+            "source_frame": 15.0
+          },
+          {
+            "index": 8,
+            "atlas": "run.png",
+            "rect": [
+              517,
+              2839,
+              256,
+              256
+            ],
+            "source_frame": 17.0
+          },
+          {
+            "index": 9,
+            "atlas": "run.png",
+            "rect": [
+              775,
+              2839,
+              256,
+              256
+            ],
+            "source_frame": 19.0
+          },
+          {
+            "index": 10,
+            "atlas": "run.png",
+            "rect": [
+              1033,
+              2839,
+              256,
+              256
+            ],
+            "source_frame": 21.0
+          },
+          {
+            "index": 11,
+            "atlas": "run.png",
+            "rect": [
+              1291,
+              2839,
+              256,
+              256
+            ],
+            "source_frame": 23.0
+          },
+          {
+            "index": 12,
+            "atlas": "run.png",
+            "rect": [
+              1549,
+              2839,
+              256,
+              256
+            ],
+            "source_frame": 25.0
+          },
+          {
+            "index": 13,
+            "atlas": "run.png",
+            "rect": [
+              1807,
+              2839,
+              256,
+              256
+            ],
+            "source_frame": 27.0
+          },
+          {
+            "index": 14,
+            "atlas": "run.png",
+            "rect": [
+              2065,
+              2839,
+              256,
+              256
+            ],
+            "source_frame": 29.0
+          },
+          {
+            "index": 15,
+            "atlas": "run.png",
+            "rect": [
+              2323,
+              2839,
+              256,
+              256
+            ],
+            "source_frame": 31.0
+          },
+          {
+            "index": 16,
+            "atlas": "run.png",
+            "rect": [
+              2581,
+              2839,
+              256,
+              256
+            ],
+            "source_frame": 33.0
+          },
+          {
+            "index": 17,
+            "atlas": "run.png",
+            "rect": [
+              2839,
+              2839,
+              256,
+              256
+            ],
+            "source_frame": 35.0
+          }
+        ]
+      }
+    }
+  },
+  "atlases": {
+    "idle.png": [
+      3612,
+      3612
+    ],
+    "run.png": [
+      3096,
+      3096
+    ]
+  }
+}

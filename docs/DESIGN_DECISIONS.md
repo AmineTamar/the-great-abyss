@@ -42,6 +42,8 @@ physics-interpolation changes unless requested.
 loot separate when those features arrive. No persistence or deck framework yet.
 
 ## Experimental (awaiting playtest)
+- Animated Lightkeeper pilot in the survival arena. The starting size is a 64 world px reference
+  silhouette with the supplied feet pivot. Idle plays at 12 FPS and Run at 24 FPS by default.
 - All P01 and P01.1 balance values: XP curve and level-up pacing (~9 picks before the boss), weapon and
   passive ranks, enemy stats (Skitter, Brute, Spitter, Charger, Exploder), elites from 1:30, wave
   director timings, Hollow Warden (boss at 5:00, three phases with enrage) values.
